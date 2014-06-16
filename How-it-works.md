@@ -17,7 +17,7 @@ Do note that the goal of keyframe processing is to make the script look like the
 ##### Keyframe correction
 The first pass is keyframe correction, or shifting. On this step sushi calculates distance of every search group to the nearest keyframes which are no farther than `--max-kf-distance` from start/end time. These distances are then (linearly) interpolated across all search groups.
 
-After the interpolation each group has two correction shifts - one at the start time and one at the end. If the group contains a single event, both shifts are applied as is, possibly changing the event duration. If the group contains multiple events, the closest-to-mean-shift-across-all-events shift is applied. Sushi will warn if you typesetting group has different shifts at start/end points because it usually means broken typesetting.
+After the interpolation each group has two correction shifts - one at the start time and one at the end. If the group contains a single event, both shifts are applied as is, possibly changing the event duration. If the group contains multiple events, the closest-to-mean-shift-across-all-events shift is applied. Sushi will warn you if any typesetting groups have different shifts at start/end points because it usually means they're broken.
 
 This step might introduce unwanted effects like disappearing lead-ins or lead to worse timing in general, but it's vital when there's some audio synchronization problems, different framerate issues etc. This step is enabled using the `--kf-mode shift` argument.
 
