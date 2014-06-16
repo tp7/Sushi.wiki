@@ -25,7 +25,7 @@ sushi --src tv.mkv --dst bd.mkv --script tv-v2.ass --chapters chapters.xml
 
 Using keyframes with external timecodes files for the source and setting max snapping to 2.5 frames
 ```
-sushi --src tv.mkv --dst bd.mkv --src-timecodes src-tcs.txt --src-keyframes tvkf.txt --dst-keyframes bdkf.txt --max-kf-snapping 2.5
+sushi --src tv.mkv --dst bd.mkv --src-timecodes src-tcs.txt --src-keyframes tvkf.txt --dst-keyframes bdkf.txt --max-kf-distance 2.5
 ```
 
 Changing fbf typesetting detection parameters for better handling of "blinking" typesetting with 1 second distance
