@@ -12,7 +12,7 @@ Keyframe processing is the only step in Sushi that can change lines duration. It
 
 There are two algorithms: keyframe _correction_ and keyframe _snapping_. You can control which of them are performed using the `--kf-mode` argument. Default value of `all` means that both are used.
 
-Do note that the goal of keyframe processing is to make the script look like the source and _not_ to improve keyframe snapping. This is done by taking into account the distance between source events and corresponding keyframes. For example, if the event was 2 frames away from the closest keyframe in the source, it will also be 2 frames away in the output (if eveything goes well).
+Do note that the goal of keyframe processing is to make the script look like the source and _not_ to improve keyframe snapping. This is done by taking into account the distance between source events and corresponding keyframes. For example, if the event was 2 frames away from the closest keyframe in the source, it will also be 2 frames away in the output (if everything goes well).
 
 ##### Keyframe correction
 The first pass is keyframe correction, or shifting. On this step sushi calculates distance of every search group to the nearest keyframes which are no farther than `--max-kf-distance` from start/end time. These distances are then (linearly) interpolated across all search groups.
