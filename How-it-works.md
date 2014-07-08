@@ -10,6 +10,8 @@ One day this page will contain detailed explanation on how Sushi works.
 #### Keyframes correction and snapping
 Keyframe processing is the only step in Sushi that can change lines duration. It works when both `--src-keyframes` and `--dst-keyframes` are provided, the script can get the FPS of both files (either extracting the timecodes automatically or using the `--dst-fps`, `--src-fps`, `--src-timecodes` and `--dst-timecodes` arguments) and `--max-kf-distance` is positive.
 
+Sushi can make these keyframes automatically using [SCXvid-standalone](https://github.com/soyokaze/SCXvid-standalone/releases) app. There are two special values for keyframes arguments: `--dst-keyframes auto` will first try to find keyframes already made by sushi and if found - use them (even if they don't match the video!), otherwise make keyframes as usual. `--dst-keyframes make` will ignore the search step and will always re-create the keyframes. Default value is not provided, you probably want to set it to `auto` yourself.
+
 There are two algorithms: keyframe _correction_ and keyframe _snapping_. You can control which of them are performed using the `--kf-mode` argument. Default value of `all` means that both are used.
 
 Do note that the goal of keyframe processing is to make the script look like the source and _not_ to improve keyframe snapping. This is done by taking into account the distance between source events and corresponding keyframes. For example, if the event was 2 frames away from the closest keyframe in the source, it will also be 2 frames away in the output (if everything goes well).
