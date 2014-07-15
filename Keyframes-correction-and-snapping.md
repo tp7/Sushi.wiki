@@ -1,13 +1,3 @@
-One day this page will contain detailed explanation on how Sushi works.
-
-#### Terminology
-
-* Event - single subtitle line with its start/end time.
-* Chapter group - single chapter or automatically detected group, e.g. "opening", "part A", "part B" and so on.
-* Search group - a number of events grouped together, e.g. 100 lines of fbf typesetting.
-
-
-#### Keyframes correction and snapping
 Keyframe processing is the only step in Sushi that can change lines duration. It works when both `--src-keyframes` and `--dst-keyframes` are provided, the script can get the FPS of both files (either extracting the timecodes automatically or using the `--dst-fps`, `--src-fps`, `--src-timecodes` and `--dst-timecodes` arguments) and `--max-kf-distance` is positive.
 
 Sushi can make these keyframes automatically using [SCXvid-standalone](https://github.com/soyokaze/SCXvid-standalone/releases) app. There are two special values for keyframes arguments: `--dst-keyframes auto` will first try to find keyframes already made by sushi and if found - use them (even if they don't match the video!), otherwise make keyframes as usual. `--dst-keyframes make` will ignore the search step and will always re-create the keyframes. Default value is not provided, you probably want to set it to `auto` yourself.
