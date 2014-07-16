@@ -1,0 +1,1 @@
+Sushi is a bug free software that doesn't produce any errors.
