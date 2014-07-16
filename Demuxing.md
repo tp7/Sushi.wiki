@@ -22,7 +22,7 @@ If there is more than one appropriate stream in the file (e.g. two audio streams
 
 You can still tell Sushi to use some external files instead of extracting stuff automatically using the arguments mentioned above. For example, when `--chapters` argument is set, Sushi will not try to extract the chapters from the source file. 
 
-If there is some chapters in the provided source file but for some reason you don't want to use any chapters at all, you can use `--chapters none` to disable them. Automatic grouping will be used instead (unless disabled).
+If there are some chapters in the provided source file but for some reason you don't want to use any chapters at all, you can use `--chapters none` to disable them. Automatic grouping will be used instead (unless disabled).
 
 Sushi can also use mkvextract instead of ffmpeg for timecodes extraction. For some reason ffmpeg is extremely slow for this so you really want to have mkvextract available in your PATH or the Sushi folder. But don't worry - if it's not found, Sushi will fallback to ffmpeg and everything should still work as expected.
 
