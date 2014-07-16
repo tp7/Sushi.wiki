@@ -1,4 +1,4 @@
-Sushi works only on WAV files and cannot perform any demuxing or decoding on its own. But it can use ffmpeg to automatically extract WAV streams and other things from audio/video files. Do note that Sushi does not contain ffmpeg so you have to download it separately and put it into the same folder or add it to yout PATH. 
+Sushi works only on WAV files and cannot perform any demuxing or decoding on its own. But it can use ffmpeg to automatically extract WAV streams and other things from audio/video files. Do note that Sushi does not contain ffmpeg so you have to download it separately and put it into the same folder or add it to your PATH. 
 
 There are multiple files that Sushi can use during processing:
 
