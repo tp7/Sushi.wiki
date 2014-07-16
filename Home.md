@@ -1,4 +1,4 @@
-This documentation contains very in-depth explanation of Sushi inner workings, reasoning behind some of the design decisions and detailed description of command-line arguments.
+This documentation contains very in-depth explanation of Sushi's inner workings, reasoning behind some of the design decisions and detailed description of command-line arguments.
 
 The general algorithm is very simple:
 
