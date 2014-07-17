@@ -1,6 +1,6 @@
-Postprocessing in Sushi works on chapter groups. These groups are either formed from the actual chapters or automatically by grouping events with similar shifts. Grouping can be disabled using the `--no-grouping` switch but it will also disable all postprocessing except keyframes.
+Postprocessing in Sushi works on chapter groups. These groups are either formed from the actual chapters or automatically  created by grouping events with similar shifts. Grouping can be disabled using the `--no-grouping` switch but it will also disable all postprocessing except keyframes.
 
-You can also control the minimum size of automatically created groups using the `--min-group-size` argument (1 by default). Increasing the minimum group size will allow better error handling but will result in wrong output if there's actually a valid short group with its own shift. In general you just want to use chapters and stop thinking about it.
+You can also control the minimum size of automatically created groups using the `--min-group-size` argument (1 by default). Increasing the minimum group size will allow better error handling but might result in wrong output if there's actually a valid short group of events. In general you just want to use chapters and stop thinking about it.
 
 ### Border fixing
 
@@ -15,7 +15,7 @@ It is very likely that the included 5.0 value is wrong and should actually be 1.
 
 ### Group averaging
 
-The whole grouping idea comes from a simple fact that there are often distinct groups in the video. Common examples are "Part A", "Opening", "Ending" and so on. It is very likely that all events inside each group will share a single common shift. Indeed, it's hard to imagine an opening with half of its line getting shifted by a second forward and another half by two seconds backwards.
+The whole grouping idea comes from a simple fact that there are often distinct groups in the video. Common examples are "Part A", "Opening", "Ending" and so on. It is very likely that all events inside each group will share a single common shift. Indeed, it's hard to imagine an opening with half of its lines getting shifted by a second forward and another half by two seconds backwards.
 
 Sushi uses this fact and averages the shift across all events in every group. The average is weighted on the similarity of the corresponding audio segments between the source and the destination files so that segments with lower difference have stronger impact on the result group shift.
 
