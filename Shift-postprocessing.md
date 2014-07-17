@@ -11,7 +11,7 @@ Consider the following shifts:
 ```
 1.0  1.0  1.0  1.0  5.0  1.0  1.0  1.0  1.0  1.0
 ```
-It is very likely that the included 5.0 value is wrong and should actually be 1.0. Sushi tries to remove outliers like this by applying a running median to the group shifts. You can control the radius of this median using the `--smooth-radius` parameter. Do not that this parameter sets the radius of the median and not its diameter. This means that the default value of 3 will result in every shift being replaced by a median of 7 values nearby values (including the current one).
+It is very likely that the included 5.0 value is wrong and should actually be 1.0. Sushi tries to remove outliers like this by applying a running median to the group shifts. You can control the radius of this median using the `--smooth-radius` parameter. Do not that this parameter sets the radius of the median and not its diameter. This means that the default value of 3 will result in every shift being replaced by a median of 7 nearest values (including the current one).
 
 ### Group averaging
 
