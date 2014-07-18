@@ -31,4 +31,4 @@ After the job is done, Sushi will delete all the demuxed streams. To avoid this,
 One more thing you need to know about demuxing – even though Sushi can downsample the audio itself, it uses ffmpeg to do this during demuxing (when used). For example, if you specify `--sample-rate` to be 12000 and provide an mkv file as `--src` argument, Sushi will extract the audio as a 12kHz mono WAV. If then you'll decide to use this file with Sushi and specify `--sample-rate` larger then 12000, you'll get undefined behavior.
 
 
-  [1]: https://github.com/tp7/Sushi/wiki/Keyframes-correction-and-snapping
+  [1]: https://github.com/tp7/Sushi/wiki/Shift-postprocessing#keyframes
