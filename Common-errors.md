@@ -15,6 +15,9 @@ Also, don't forget to include the full log. You can output it into a file by app
 #### OpenCV Error: Assertion failed
 This error indicates that Sushi failed while searching for one of the lines in the provided destination WAV file. It most likely means a genuine bug in Sushi and you probably want to report it.
 
+#### ZeroDivisionError: Weights sum to zero, can't be normalized
+This happens when one of the chapter groups ends up having only linked events. This is usually a bug and you should report it.
+
 #### Increasing shift error
 You might notice something similar to the following example in the log.
 ```
