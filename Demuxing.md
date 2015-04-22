@@ -16,9 +16,11 @@ If ffmpeg _is_ available, Sushi will try to extract some of these things for you
 * For `--dst` file timecodes and the audio will be extracted.
 * For `--src` file timecodes, subtitles, chapters and the audio will be extracted.
 
+By default Sushi will output all extracted data in directory of original file. You can specify another directory using the `--temp-dir` parameter.
+
 Do note that Sushi [will not make keyframes by default][1].
 
-If there is more than one appropriate stream in the file (e.g. two audio streams), Sushi will print an error and ask you to add the appropriate `--src-audio x` argument, where `x` equals the index of the audio stream in the container (it will be printed for you). There are also `--dst-audio` and `--src-script` arguments that work like this.
+If there is more than one appropriate stream in the file (e.g. two audio streams) and none of these streams is marked as `default`, Sushi will print an error and ask you to add the appropriate `--src-audio x` argument, where `x` equals the index of the audio stream in the container (it will be printed for you). There are also `--dst-audio` and `--src-script` arguments that work like this.
 
 You can still tell Sushi to use some external files instead of extracting stuff automatically using the arguments mentioned above. For example, when `--chapters` argument is set, Sushi will not try to extract the chapters from the source file. 
 
