@@ -1,7 +1,7 @@
 Sushi is by no means perfect and cannot handle many complicated cases or missformed input. This page outlines some of the most common errors you might encounter.
 
 #### How to report a bug
-Most bugs cannot be fixed easily and you'll have to provide the audio files and the script. Because original WAV files are quite large, you probably want to one (or both) of the following:
+Most bugs cannot be fixed easily and you'll have to provide the audio files and the script. Because the original WAV files are usually large, you probably want to do one (or both) of the following:
 
 1. If ffmpeg is used for demuxing, run the failed command line with additional `--no-cleanup` switch. Upload the downsampled mono WAV files produced by Sushi.
 2. Reencode the audio to some reasonably high quality lossy audio codec, e.g. AAC. 
