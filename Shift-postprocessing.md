@@ -1,7 +1,5 @@
 Postprocessing in Sushi works on chapter groups. These groups are either formed from the actual chapters or automatically  created by grouping events with similar shifts. Grouping can be disabled using the `--no-grouping` switch but it will also disable all postprocessing except keyframes.
 
-You can also control the minimum size of automatically created groups using the `--min-group-size` argument (1 by default). Increasing the minimum group size will allow better error handling but might result in wrong output if there's actually a valid short group of events. In general you just want to use chapters and stop thinking about it.
-
 ### Border fixing
 
 It is quite common to get incorrect results for events located very close to the audio start/end or near the chapter borders. Sushi tries to handle this case by detecting the lines with unusually high difference and linking them to the first valid line. There's no way to control this behavior.
