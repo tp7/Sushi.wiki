@@ -1,8 +1,6 @@
 Audio search is the main part of Sushi processing. 
 
-Internally all search is performed on downsampled mono WAV streams, using either unsigned 8-bit samples (`--sample-type uint8`, enabled by default) or 32-bit float samples (`--sample-type float32`). Downsampled rate can also be configured using the `--sample-rate` argument, 12kHz (12000) by default. Using downsample rate larger than the original sampling rate results in undefined behaviour. 
-
-In general increasing sampling rate leads to better searching but noticeably worse performance. You probably want to set it to 24000 if your script has a lot of short lines. Changing sample type to float can improve precision in theory but I've never seen it being useful in practice.
+Internally all search is performed on downsampled mono WAV streams, using unsigned 8-bit samples. Downsampled rate can be configured using the `--sample-rate` argument, 12kHz (12000) by default. In general increasing sampling rate leads to better searching but noticeably worse performance. You probably want to set it to 24000 if your script has a lot of short lines. Using downsample rate larger than the original sampling rate results in undefined behaviour.
 
 The following types of events are ignored during the search:
 
