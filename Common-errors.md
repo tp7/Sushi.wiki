@@ -3,17 +3,17 @@ Sushi is by no means perfect and cannot handle many complicated cases or missfor
 #### How to report a bug
 Most bugs cannot be fixed easily and you'll have to provide the audio files and the script. Because the original WAV files are usually large, you probably want to do one (or both) of the following:
 
-1. If ffmpeg is used for demuxing, run the failed command line with additional `--no-cleanup` switch. Upload the downsampled mono WAV files produced by Sushi.
+1. If ffmpeg is used for demuxing, run the failed Sushi command line with additional `--no-cleanup` switch. Upload the downsampled mono WAV files produced by Sushi.
 2. Reencode the audio to some reasonably high quality lossy audio codec, e.g. AAC. 
 
-These steps will ensure that you have relatively small WAV files to upload. Alternatively, if the files are easily and publicly available, you can just send me a link.
+These steps will ensure that you have relatively small files to upload. Alternatively, if the files are easily and publicly available, you can just send me a link.
 
 Also, don't forget to include the full log. You can output it into a file by appending `2> filename.log` to the end of your command line.
 
 ### Errors
 
 #### OpenCV Error: Assertion failed
-This error indicates that Sushi failed while searching for one of the lines in the provided destination WAV file. It most likely means a genuine bug in Sushi and you probably want to report it.
+This error indicates that Sushi failed while searching for one of the lines in the provided destination WAV file. It most likely means a genuine bug in Sushi and you should report it.
 
 #### ZeroDivisionError: Weights sum to zero, can't be normalized
 This happens when one of the chapter groups ends up having only linked events. This is usually a bug and you should report it.
