@@ -43,6 +43,6 @@ DEBUG: 0:20:53.94-0:20:54.64: shift: -25.426916666667, diff: 0.542516529560
 DEBUG: 0:20:54.64-0:20:56.23: shift: -26.871000000000, diff: 0.498153328896
 DEBUG: 0:20:56.23-0:20:56.90: shift: -27.713000000000, diff: 0.495495349169
 ```
-This usually means that Sushi failed to locate appropriate audio segments for a few consecutive events and couldn't recover from it. This might happen when your `--window` value is too low or the destination audio stream simply doesn't match the source well enough (e.g. the ending got replaced in the BD release).
+This usually means that Sushi failed to locate appropriate audio segments for a few consecutive events and the [error recovery algorithm](https://github.com/tp7/Sushi/wiki/Audio-search#search-algorithm) didn't work.
 
-If you're sure the appropriate audio segment *does* exist in the destination audio, try increasing the `--window` parameter. If it doesn't help or if there's an actual mastering difference between audio streams - you're out of luck. Right now Sushi cannot recover from errors like this and they result in undefined behavior - the script will either crash or produce totally broken output. This error doesn't happen *too* often and right now we're looking for (a few) sample streams to try to come up with a workaround.
+If you're sure the appropriate audio segment *does* exist in the destination audio, try increasing the `--window` or `--max-window` parameter. If that doesn't work please file a bug report.
