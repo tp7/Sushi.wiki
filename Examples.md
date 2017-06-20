@@ -10,7 +10,7 @@ sushi --src tv.mkv --dst bd.mkv
 
 Changing audio and search parameters for possibly better, but slower shifting
 ```
-sushi --src tv.mkv --dst bd.mkv --window 15 --sample-type float32 --sample-rate 24000
+sushi --src tv.mkv --dst bd.mkv --window 15 --sample-rate 24000
 ```
 
 Specifying stream indexes in the video files with multiple candidate streams
